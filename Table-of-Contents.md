@@ -1,1 +1,1 @@
-Welcome to the Daily Bug Bounty Challenge!
+# Daily Bounty Challenge Content
